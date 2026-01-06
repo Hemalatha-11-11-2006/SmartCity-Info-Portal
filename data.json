@@ -1,0 +1,101 @@
+{
+  "project": "SmartCity AI Portal",
+  "version": "1.0.0",
+  "description": "Interactive city exploration portal with AI assistant",
+  "features": [
+    "Google Maps Integration",
+    "Voice Search",
+    "AI Chatbot",
+    "Category Filters",
+    "Place Details",
+    "Directions",
+    "Location Services"
+  ],
+  "apis_used": [
+    "Google Maps JavaScript API",
+    "Google Places API",
+    "Google Speech Recognition (Web API)",
+    "Mock Gemini AI Responses"
+  ],
+  "categories": [
+    {
+      "id": "hotel",
+      "name": "Hotels",
+      "icon": "fa-hotel",
+      "color": "#4285F4"
+    },
+    {
+      "id": "restaurant",
+      "name": "Restaurants",
+      "icon": "fa-utensils",
+      "color": "#EA4335"
+    },
+    {
+      "id": "park",
+      "name": "Parks",
+      "icon": "fa-tree",
+      "color": "#34A853"
+    },
+    {
+      "id": "beach",
+      "name": "Beaches",
+      "icon": "fa-umbrella-beach",
+      "color": "#FBBC05"
+    },
+    {
+      "id": "mall",
+      "name": "Shopping Malls",
+      "icon": "fa-shopping-cart",
+      "color": "#8E44AD"
+    },
+    {
+      "id": "cinema",
+      "name": "Cinemas",
+      "icon": "fa-film",
+      "color": "#E67E22"
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping Complexes",
+      "icon": "fa-store",
+      "color": "#2ECC71"
+    }
+  ],
+  "cities": {
+    "chennai": {
+      "name": "Chennai",
+      "state": "Tamil Nadu",
+      "popular_for": ["Beaches", "Temples", "Food"]
+    },
+    "bangalore": {
+      "name": "Bangalore",
+      "state": "Karnataka",
+      "popular_for": ["IT Parks", "Gardens", "Nightlife"]
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "state": "Maharashtra",
+      "popular_for": ["Gateway of India", "Bollywood", "Street Food"]
+    },
+    "delhi": {
+      "name": "Delhi",
+      "state": "Delhi",
+      "popular_for": ["Historical Monuments", "Street Food", "Shopping"]
+    }
+  },
+  "voice_commands": [
+    "Find hotels near me",
+    "Show restaurants",
+    "Where are the parks?",
+    "Beaches in Chennai",
+    "Shopping malls nearby",
+    "Cinema halls",
+    "Budget places",
+    "Luxury hotels"
+  ],
+  "chatbot_responses": {
+    "greeting": "Hello! I'm your SmartCity AI assistant. How can I help you explore the city today?",
+    "help": "I can help you find places, get directions, suggest activities, and answer city-related questions.",
+    "fallback": "I'm still learning! Try asking about hotels, restaurants, parks, beaches, malls, or cinemas."
+  }
+}
